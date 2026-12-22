@@ -364,7 +364,7 @@ Two separate games for the children live next to Math Expedition and are publish
 - **My Hamster** (Hammy): https://appleinfire.github.io/Math/games/hamster/
 
 They started as Claude artifacts and moved here so they open on any device without a Claude account. Each is one
-`index.html` (all pictures drawn in code; the hamster loads three.js from jsDelivr). `games/family.js` gives them the
+`index.html` (all pictures drawn in code; the hamster uses three.js 0.149 from `games/vendor/`). `games/family.js` gives them the
 same family save as Math Expedition: one family code + PIN works in every app, and on a device where Math Expedition
 (or another of our apps) is already connected to the family, the games join it by themselves. Without a family they
 save on the device only. Each game's data is at `families/<sha256(root|my-zoo or my-hamster)>/profiles/...`.
